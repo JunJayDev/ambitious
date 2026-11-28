@@ -8,7 +8,7 @@
     {
       "name": "ambitious",
       "source": "./",
-      "description": "Ask an agent to do something directly and you get the default answer. ambitious aims higher."
+      "description": "Agent skill for Claude Code and Codex that makes your agent more ambitious, so it aims higher on any work you do."
     }
   ]
 }

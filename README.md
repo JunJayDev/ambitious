@@ -1,8 +1,8 @@
-# ambitious
+# ambitious — An agent skill that makes your agent aim higher
 
 English | [简体中文](README.zh-CN.md)
 
-Ask an agent to do something directly and you get the default answer: the usual way of doing it, just faster. `ambitious` aims higher. Point it at anything you're working on—code, a draft, a plan, or a running workflow—and it starts from what you already have, holds it up to how leading experts work, goes back to what you're actually trying to achieve, and pulls in techniques from other fields.
+`ambitious` is an agent skill (`SKILL.md`) for Claude Code, Codex, and any other agent that supports skills. By default, an agent takes a request at face value and finishes routine work the standard way in less time. `ambitious` pushes it past the obvious answer—not just in coding, but whenever you are shaping a document, mapping out a plan, or running a workflow. Taking the work you already have in progress, it benchmarks your approach against top practitioners, focuses on the real outcome behind the task, and borrows methods from other disciplines.
 
 ## Install
 
