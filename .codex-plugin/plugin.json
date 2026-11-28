@@ -1,8 +1,14 @@
 {
   "name": "ambitious",
   "version": "0.1.0",
-  "description": "A skill that makes Claude Code and Codex aim past the default answer: ideas that raise what you already have, each with how you'd know it worked. You judge.",
-  "keywords": ["ambition", "ideas", "design", "planning", "skills"],
+  "description": "Ask an agent to do something directly and you get the default answer. ambitious aims higher.",
+  "keywords": [
+    "ambition",
+    "ideas",
+    "design",
+    "planning",
+    "skills"
+  ],
   "skills": "./skills",
   "interface": {
     "displayName": "ambitious",

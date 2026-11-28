@@ -1,10 +1,19 @@
 {
   "name": "ambitious",
   "version": "0.1.0",
-  "description": "A skill that makes Claude Code and Codex aim past the default answer: ideas that raise what you already have, each with how you'd know it worked. You judge.",
+  "description": "Ask an agent to do something directly and you get the default answer. ambitious aims higher.",
   "license": "MIT",
   "homepage": "https://github.com/JunJayDev/ambitious",
   "repository": "https://github.com/JunJayDev/ambitious",
-  "keywords": ["ambition", "ideas", "design", "first-principles", "planning", "skills"],
-  "author": {"name": "ambitious contributors"}
+  "keywords": [
+    "ambition",
+    "ideas",
+    "design",
+    "first-principles",
+    "planning",
+    "skills"
+  ],
+  "author": {
+    "name": "ambitious contributors"
+  }
 }
