@@ -1,0 +1,12 @@
+{
+  "name": "ambitious",
+  "description": "ambitious: make your agent aim past the default answer",
+  "owner": {"name": "ambitious contributors"},
+  "plugins": [
+    {
+      "name": "ambitious",
+      "source": "./",
+      "description": "A skill that makes Claude Code and Codex aim past the default answer: ideas that raise what you already have, each with how you'd know it worked. You judge."
+    }
+  ]
+}
